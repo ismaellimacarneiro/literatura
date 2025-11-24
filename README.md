@@ -10,9 +10,6 @@ durante a trilha de Spring Boot da Alura + Oracle</p>
 <img src="/imagens/badge.png" alt="Badge do desafio">
 </div>
 
-# Para saber mais sobre a API
-[Gutendex](https://gutendex.com/)
-
 # Sobre o projeto
 <p>O projeto foi desenvolvido utilizando JAVA e Spring Boot na versão 3.3, o mesmo foi realizado com Maven para testes,
 nosso projeto consiste em uma livraria, na qual nosso público irá buscar por determinado título e deveremos trazer as informações
